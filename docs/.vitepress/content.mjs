@@ -22,7 +22,6 @@ export const srcExclude = [
   "interviews/java/reflection.md",
   "interviews/fundamentals/index.md",
   "programming-languages/c-sharp/index.md",
-  "programming-languages/go/index.md",
   "programming-languages/structured-query-language/index.md",
   "programming-languages/typescript/index.md",
   "programming-languages/c-plus-plus/10-C++新特性.md",
