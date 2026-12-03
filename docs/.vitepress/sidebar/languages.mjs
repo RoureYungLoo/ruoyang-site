@@ -33,6 +33,10 @@ export const languagesSidebar = {
     directory: "programming-languages/python",
     base: "/programming-languages/python/",
   }),
+  "/programming-languages/go/": generateSidebar({
+    directory: "programming-languages/go",
+    base: "/programming-languages/go/",
+  }),
   "/programming-languages/lua/": generateSidebar({
     directory: "programming-languages/lua",
     base: "/programming-languages/lua/",

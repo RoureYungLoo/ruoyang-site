@@ -18,6 +18,7 @@
 14. go标准库：https://pkg.go.dev/std   https://golang.google.cn/pkg/
 15. https://golang.halfiisland.com/
 16. [前景 · Go语言中文文档](http://topgoer.com/)
+17. [中文文档](https://golang.ac.cn/)
 
 ## 学习路线
 
