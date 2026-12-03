@@ -13,6 +13,7 @@ export const languagesSidebar = {
   "/programming-languages/javascript/": generateSidebar({
     directory: "programming-languages/javascript",
     base: "/programming-languages/javascript/",
+    text: "JavaScript编程语言",
   }),
   "/programming-languages/c/": generateSidebar({
     directory: "programming-languages/c",
@@ -32,13 +33,16 @@ export const languagesSidebar = {
   "/programming-languages/python/": generateSidebar({
     directory: "programming-languages/python",
     base: "/programming-languages/python/",
+    text: "Python编程语言",
   }),
   "/programming-languages/go/": generateSidebar({
     directory: "programming-languages/go",
     base: "/programming-languages/go/",
+    text: "Go编程语言",
   }),
   "/programming-languages/lua/": generateSidebar({
     directory: "programming-languages/lua",
     base: "/programming-languages/lua/",
+    text: "Lua编程语言",
   }),
 };
