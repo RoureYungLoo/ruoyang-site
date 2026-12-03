@@ -40,6 +40,7 @@ export const nav = [
           { text: "C", link: "/programming-languages/c/" },
           { text: "C++", link: "/programming-languages/c-plus-plus/" },
           { text: "Python", link: "/programming-languages/python/" },
+          { text: "Go", link: "/programming-languages/go/" },
           { text: "Lua", link: "/programming-languages/lua/" },
         ],
       },
