@@ -4,6 +4,88 @@ order: 0
 ---
 # 安装
 
+go 命令
+
+```bash
+go mod init
+go mod edit
+go mod tidy
+
+go run .
+go build
+go install
+
+go env
+```
+
+环境变量
+
+```
+set AR=ar                         # 操作静态库归档文件的工具，主要用于 gccgo 构建流程
+set CC=gcc                        # C 编译器命令，cgo 编译 C 代码时使用
+set CGO_CFLAGS=-O2 -g              # cgo 编译 C 代码的参数。-O2 启用优化，-g 生成调试信息
+set CGO_CPPFLAGS=                  # cgo 的预处理器参数，例如头文件目录 -I 和宏定义 -D。当前为空
+set CGO_CXXFLAGS=-O2 -g            # cgo 编译 C++ 代码的参数
+set CGO_ENABLED=0                  # 当前关闭 cgo。含有 import "C" 的源码文件会被排除在构建之外
+set CGO_FFLAGS=-O2 -g              # cgo 编译 Fortran 代码的参数
+set CGO_LDFLAGS=-O2 -g             # cgo 链接阶段的参数。也可用于指定库目录 -L 和要链接的库 -l
+set CXX=g++                        # C++ 编译器命令
+set GCCGO=gccgo                    # 使用 go build -compiler=gccgo 时调用的 GCC Go 编译器命令
+
+set GO111MODULE=                   # 模块模式开关。留空时使用默认行为，当前启用 Go Modules
+set GOAMD64=v1                     # amd64 目标的 CPU 指令集等级。v1 是兼容范围最广的基线
+set GOARCH=amd64                   # 编译产物的目标 CPU 架构。amd64 指 Intel 和 AMD 的 64 位 x86 架构
+set GOAUTH=netrc                   # Go 访问 HTTPS 模块代理或查询模块仓库地址时的认证方式。可从 netrc 文件取凭据
+set GOBIN=D:\Users\ruoya\go\bin     # go install 安装可执行工具的目录
+set GOCACHE=C:\Users\ruoya\AppData\Local\go-build
+                                   # 本地构建缓存目录，保存可复用的编译结果和成功的测试结果
+set GOCACHEPROG=                   # 外部构建缓存程序。留空时使用 Go 自带的本地缓存
+set GODEBUG=                       # Go 运行时和工具链的诊断及兼容性开关。当前没有通过此变量传入额外设置
+set GOENV=C:\Users\ruoya\AppData\Roaming\go\env
+                                   # Go 用户配置文件的位置。go env -w 将设置写入这里
+set GOEXE=.exe                     # 目标平台的可执行文件后缀，由 Go 根据 GOOS 计算
+set GOEXPERIMENT=                  # Go 工具链的实验性功能开关。留空时使用工具链默认配置
+set GOFIPS140=off                  # 构建时的 FIPS 140-3 密码学模式。off 表示默认不启用该模式
+set GOFLAGS=                       # 自动传给 Go 命令的默认参数，例如 -mod=vendor。当前为空
+
+set GOGCCFLAGS=-m64 -fno-caret-diagnostics -Qunused-arguments -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\ruoya\AppData\Local\Temp\go-build2649468549=/tmp/go-build -gno-record-gcc-switches
+                                   # Go 自动生成的 C 编译器参数，包含目标位数、诊断格式、链接选项和路径映射
+set GOHOSTARCH=amd64               # 正在运行的 Go 工具链自身的 CPU 架构
+set GOHOSTOS=windows               # 正在运行的 Go 工具链自身的操作系统
+set GOINSECURE=                    # 允许直接获取指定模块时使用不安全的传输方式。当前没有配置例外
+set GOMOD=NUL                      # 当前主模块的 go.mod 路径。NUL 表示模块模式已启用，但当前位置未找到主模块
+set GOMODCACHE=D:\Users\ruoya\go\pkg\mod
+                                   # 已下载的第三方 Go 模块的缓存目录
+set GONOPROXY=                     # 匹配的模块绕过 GOPROXY，直接从源获取。默认沿用 GOPRIVATE
+set GONOSUMDB=                     # 匹配的模块跳过公共校验和数据库。默认沿用 GOPRIVATE
+set GOOS=windows                   # 编译产物的目标操作系统
+set GOPACKAGESDRIVER=              # go/packages 使用的外部包加载程序，例如 Bazel 的驱动。当前未指定
+set GOPATH=D:\Users\ruoya\go        # 默认模块缓存和工具安装目录的基础路径，也供旧式 GOPATH 模式使用
+set GOPRIVATE=                     # 私有模块的路径匹配规则，也是 GONOPROXY 和 GONOSUMDB 的默认来源
+set GOPROXY=https://goproxy.cn,direct
+                                   # 优先从 goproxy.cn 下载。代理返回 404 或 410 时直接访问模块源
+set GOROOT=D:\Program Files\Go     # 当前 Go SDK 根目录，包含标准库源码和工具链
+set GOSUMDB=sum.golang.org         # 用于验证公开模块内容的校验和数据库
+
+set GOTELEMETRY=local              # Go 工具链的遥测模式。local 表示数据仅收集并保存在本机
+set GOTELEMETRYDIR=C:\Users\ruoya\AppData\Roaming\go\telemetry
+                                   # 本机 Go 遥测数据和相关配置的存放目录
+set GOTMPDIR=                      # Go 构建和测试用的临时目录。留空时使用系统临时目录
+set GOTOOLCHAIN=auto               # 默认用随 go 安装的工具链，项目需要更新版本时可自动选择并下载
+set GOTOOLDIR=D:\Program Files\Go\pkg\tool\windows_amd64
+                                   # SDK 内部工具的目录，例如 compile、link 和 cover
+set GOVCS=                         # 控制 Go 下载模块时允许使用哪些版本控制工具。当前采用默认规则
+set GOVERSION=go1.27.4             # 这次 go env 实际使用的工具链版本
+set GOWORK=                        # 当前生效的 go.work 路径。这里为空，表示未启用 Go 工作区
+set PKG_CONFIG=pkg-config          # cgo 查询本机库的头文件路径和链接参数时使用的工具
+```
+
+go模块
+
+- 创建模块
+- 模块导入
+- 函数, 数组, map, 切片, 测试, 编译,安装
+
 # 包
 
 每个 Go 程序都由包构成
