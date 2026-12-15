@@ -91,73 +91,83 @@ https://www.zhihu.com/question/466080367/answer/2304713833
 
 ## 书籍推荐
 
-### 入门
+### 语言基础
 
-《go语言趣学指南》
+1. **[《Go语言圣经》](https://golang-china.github.io/gopl-zh/?utm_source=chatgpt.com)／《Go程序设计语言》**——同一原著，选择一个译本。
+2. 《Go语言之路》——李文周。
+3. 《Head First Go语言程序设计》。
+4. 《Go语言趣学指南》。
+5. 《Go语言实战》——William Kennedy 等。
+6. [《Go入门指南》](https://learnku.com/docs/the-way-to-go/book-intro/3560?utm_source=chatgpt.com)——与你列出的 GitHub 版本合并。
+7. 《Go语言程序设计》——Mark Summerfield，区别于第 1 项。
+8. 《Go语言从入门到进阶实战》。
+9. 《Go语言入门经典》。
+10. 《Go语言编程》。
+11. 《Go语言编程入门与实战技巧》。
 
-《go入门指南》https://learnku.com/docs/the-way-to-go/book-intro/3560
+### 语言深化与惯用写法
 
-[the-way-to-go_ZH_CN/eBook/directory.md at master · unknwon/the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN/blob/master/eBook/directory.md)
+1. **《Go语言精进之路》1**。
+2. [《Go语言101》](https://gfw.go101.org/article/101.html?utm_source=chatgpt.com)——配套深入阅读、查漏补缺。
+3. 《Go语言核心编程》。
+4. 《玩转 Go》——若指 *Mastering Go* 中文译本，放在此阶段。
 
-《go语言编程》
+### 并发编程
 
-《[go语言101](https://gfw.go101.org/article/101.html)》https://github.com/go101/go101
+1. **《Go语言精进之路》2**——先读并发、同步和错误处理部分。
+2. 《Concurrency in Go》／《Go语言并发之道》——原版与译本，二选一。
+3. 《Go并发编程实战》——补充阅读。
 
-《go语言程序设计》
+### Web、项目与工程实践
 
-《Go语言从入门到进阶实战》
+1. 《Go Web 编程》——这里按郑兆雄版。
+2. **《Go语言编程之旅》**——边读边实现项目。
+3. **《100个Go语言典型错误》**——与项目交叉阅读。
+4. 《Go语言高并发与微服务实战》——已有 HTTP／RPC 实践后选读。
 
+### 实现原理、运行时与源码
 
+1. 《Go专家编程》——作为进入源码学习的过渡。
+2. **[《Go语言设计与实现》](https://draven.co/golang/?utm_source=chatgpt.com)**——本阶段主读。
+3. 《Go语言学习笔记》——对照查阅，语言详解部分可以提前。
+4. 《Go语言底层原理剖析》——按主题补充。
 
-《Go语言入门经典》
+### 系统编程与编译器专题
 
-《Go语言编程》
+1. **《Go语言高级编程》**——CGO、汇编等按需深入；RPC／Web 部分可以提前。
+2. [《Go语法树入门》](https://chai2010.cn/go-ast-book/index.html?utm_source=chatgpt.com)——现名《Go语言定制指南》，研究 AST、代码生成与编译器时阅读。
 
-《Go语言编程入门与实战技巧》
+### 贯穿全程的参考资料
 
+- **《Go语言标准库》**：学完基础后，随用随查。
+- **[GoLang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap?utm_source=chatgpt.com)**：开始时浏览，之后作为知识清单。
 
+## 重构
 
-玩转go
+### 架构书籍
 
-go语言标准库
+ 《软件设计的哲学》第 2 版: 新系统怎样组织
+《修改代码的艺术》: 如何可靠地迁移旧业务
+《发布！设计与部署稳定的分布式系统》第 2 版，:解决稳定性
+《软件架构：架构模式、特征及实践指南》: 
+《 DDIA 》: 处理广告系统中的状态与数据流
+《重构：改善既有代码的设计》: 解决代码屎山问题
 
-go语言之路
+### go工程/数据/重构
 
-### 进阶
+Go 底层原理与工程化实践》/《Go语言高效编程》、DDIA、《Release It!》
 
-《Go语言标准库》
+### 高并发流量架构设计
 
-《go语言实战》
+《亿级流量系统架构设计与实战》
+《互联网广告系统》
+《程序化广告》
 
-《go web编程》
+### 软件设计
 
-《go语言高级编程》
-
-《go语言学习笔记》
-
-《go语言底层原理剖析》
-
-alikhll/GoLang-developer-roadmap
-
-《[go语言圣经](https://golang-china.github.io/gopl-zh/)》
-
-《Go专家编程》
-
-《Go 语法树入门》
-
-《Go语言编程之旅》
-
-《Go语言高级编程》
-
-《Go语言核心编程》
-
-《Go 语言设计与实现》：https://draveness.me/golang/
-
-《**Go语言高并发与微服务实战**》
-
-《Go并发编程实战》
-
-《Go语言并发之道》
+《Modernizing Legacy Applications with Go》
+《软件设计的哲学》《重构》
+《修改代码的艺术》《软件架构：架构模式、特征及实践指南》《性能之巅》
 
 
 
