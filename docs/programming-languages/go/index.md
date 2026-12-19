@@ -44,6 +44,8 @@ https://www.zhihu.com/question/466080367/answer/2304713833
 
 [0 从零实现 KV 存储—关于本课程 - 飞书云文档 (feishu.cn)](https://w02agegxg3.feishu.cn/docx/Ktp3dBGl9oHdbOxbjUWcGdSnn3g)
 
+[golang-developer-roadmap/i18n/zh-CN/ReadMe-zh-CN.md at master · darius-khll/golang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap/blob/master/i18n/zh-CN/ReadMe-zh-CN.md)
+
 ![go1](./imgs/go1.png)
 
 ## 基础知识
@@ -117,59 +119,69 @@ https://www.zhihu.com/question/466080367/answer/2304713833
 1. **《Go语言精进之路》2**——先读并发、同步和错误处理部分。
 2. 《Concurrency in Go》／《Go语言并发之道》——原版与译本，二选一。
 3. 《Go并发编程实战》——补充阅读。
+4. [并发编程 · Go语言中文文档](https://www.topgoer.com/并发编程/)
+5. [Go语言并发 - GoLang文档](https://www.golangdev.cn/zh-cn/advance/concurrency.html)
 
 ### Web、项目与工程实践
 
 1. 《Go Web 编程》——这里按郑兆雄版。
-2. **《Go语言编程之旅》**——边读边实现项目。
-3. **《100个Go语言典型错误》**——与项目交叉阅读。
+
+   - [《Go Web 编程》 | Go 技术论坛](https://learnku.com/docs/build-web-application-with-golang)
+
+   - [Go Web 示例 - 通过示例学习 Go 中的 Web 编程](https://gowebexamples.golang.ac.cn/)
+
+2. 《Go语言编程之旅》——边读边实现项目。
+
+3. 《100个Go语言典型错误》——与项目交叉阅读。
+
 4. 《Go语言高并发与微服务实战》——已有 HTTP／RPC 实践后选读。
 
 ### 实现原理、运行时与源码
 
 1. 《Go专家编程》——作为进入源码学习的过渡。
-2. **[《Go语言设计与实现》](https://draven.co/golang/?utm_source=chatgpt.com)**——本阶段主读。
+2. [《Go语言设计与实现》](https://draven.co/golang/?utm_source=chatgpt.com)——本阶段主读。
 3. 《Go语言学习笔记》——对照查阅，语言详解部分可以提前。
 4. 《Go语言底层原理剖析》——按主题补充。
 
 ### 系统编程与编译器专题
 
-1. **《Go语言高级编程》**——CGO、汇编等按需深入；RPC／Web 部分可以提前。
+1. 《Go语言高级编程》——CGO、汇编等按需深入；RPC／Web 部分可以提前。
 2. [《Go语法树入门》](https://chai2010.cn/go-ast-book/index.html?utm_source=chatgpt.com)——现名《Go语言定制指南》，研究 AST、代码生成与编译器时阅读。
 
 ### 贯穿全程的参考资料
 
-- **《Go语言标准库》**：学完基础后，随用随查。
-- **[GoLang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap?utm_source=chatgpt.com)**：开始时浏览，之后作为知识清单。
+- 《Go语言标准库》：学完基础后，随用随查。
+- [GoLang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap?utm_source=chatgpt.com)：开始时浏览，之后作为知识清单。
 
 ## 重构
 
 ### 架构书籍
 
- 《软件设计的哲学》第 2 版: 新系统怎样组织
-《修改代码的艺术》: 如何可靠地迁移旧业务
-《发布！设计与部署稳定的分布式系统》第 2 版，:解决稳定性
-《软件架构：架构模式、特征及实践指南》: 
-《 DDIA 》: 处理广告系统中的状态与数据流
-《重构：改善既有代码的设计》: 解决代码屎山问题
+- 《软件设计的哲学》第 2 版: 新系统怎样组织
+- 《修改代码的艺术》: 如何可靠地迁移旧业务
+- 《发布！设计与部署稳定的分布式系统》第 2 版，:解决稳定性
+- 《软件架构：架构模式、特征及实践指南》
+- 《 DDIA 》: 处理广告系统中的状态与数据流
+- 《重构：改善既有代码的设计》: 解决代码屎山问题
 
 ### go工程/数据/重构
 
-Go 底层原理与工程化实践》/《Go语言高效编程》、DDIA、《Release It!》
+- 《Go 底层原理与工程化实践》
+- 《Go 语言高效编程》
+- 《DDIA》
+- 《Release It!》
 
 ### 高并发流量架构设计
 
-《亿级流量系统架构设计与实战》
-《互联网广告系统》
-《程序化广告》
+- 《亿级流量系统架构设计与实战》
+- 《互联网广告系统》
+- 《程序化广告》
 
 ### 软件设计
 
-《Modernizing Legacy Applications with Go》
-《软件设计的哲学》《重构》
-《修改代码的艺术》《软件架构：架构模式、特征及实践指南》《性能之巅》
-
-
+- 《Modernizing Legacy Applications with Go》
+- 《软件设计的哲学》《重构》
+- 《修改代码的艺术》《软件架构：架构模式、特征及实践指南》《性能之巅》
 
 ## Web开发
 

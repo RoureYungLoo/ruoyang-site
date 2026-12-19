@@ -1,3 +1,18 @@
+---
+title: Go Web
+order: 3
+---
+
+# 资源推荐
+
+《Go Web 编程》
+
+[《Go Web 编程》 | Go 技术论坛](https://learnku.com/docs/build-web-application-with-golang)
+
+[Go Web 示例 - 通过示例学习 Go 中的 Web 编程](https://gowebexamples.golang.ac.cn/)
+
+# 项目推荐
+
 | 排名 | 项目                                                         | GitHub Stars | 定位与主要特点                                           |
 | ---- | ------------------------------------------------------------ | ------------ | -------------------------------------------------------- |
 | 1    | [Gin](https://github.com/gin-gonic/gin?utm_source=chatgpt.com) | **89,676**   | 轻量 HTTP 框架；路由、中间件、参数绑定，适合通用 API     |
@@ -21,7 +36,7 @@
 
 延续前面的方式，按 GitHub Stars 降序排列。**统计时间：2026 年 12 月 4 日 00:37，北京时间。**
 
-## 一、值得补充的 9 个项目
+## 一、其他项目
 
 | 项目                                                         | GitHub Stars | 类型 / 底层                            | 主要特点                                                     |
 | ------------------------------------------------------------ | ------------ | -------------------------------------- | ------------------------------------------------------------ |
@@ -35,7 +50,7 @@
 | [**Gear**](https://github.com/teambition/gear?utm_source=chatgpt.com) | **542**      | 轻量 Web 框架；`net/http`              | 可组合的中间件、路由、Context 和错误处理，适合希望保留标准库生态的服务。[GitHub](https://github.com/teambition/gear?utm_source=chatgpt.com) |
 | [**fasthttp/router**](https://github.com/fasthttp/router?utm_source=chatgpt.com) | **503**      | 专用路由器；`fasthttp`                 | 为 fasthttp 提供 Radix 树路由和路径参数处理，适合自行组合 HTTP 服务组件。[GitHub](https://github.com/fasthttp/router?utm_source=chatgpt.com) |
 
-## 二、这里面，我建议你优先看哪些？
+## 二、项目选择
 
 ### 1. 想兼顾性能、简洁和标准库生态：Chi
 
@@ -62,7 +77,7 @@ Iris 提供的能力比纯路由器更多，包括 MVC、依赖注入和较完�
 
 因此，选择它们通常是为了改善服务开发、治理和维护，**不能据此推断它们的单机 HTTP 吞吐一定高于 Gin、Fiber 或 Hertz。**
 
-## 三、针对你的高并发 HTTP 服务，怎么缩小范围？
+## 三、高并发
 
 我建议这样安排下一轮比较：
 
